@@ -15,9 +15,11 @@ int main ()
         
         for (int i = 0; i < 1000000; i++)
         {
+            int inseriu = 0;
             int x = rand();
-            b=bstInsertKey(b,x);
+            b=bstInsertKey(b,x,&inseriu);
         }
+        b=balance(b);
         int altura = bstHeight(b);
         h += (float) altura;
         printf("Atura eh %d\n",altura);
